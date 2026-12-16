@@ -1,49 +1,37 @@
-# Functional Safety of a Lane Assistance System
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Functional Safety: Lane Assistance: A full ISO 26262 safety case for a lane keeping feature"></p>
 
+A lane assistance system nudges the steering wheel when a car drifts out of its lane, and keeps it there. Done wrong, it can steer a car off the road. This project works through ISO 26262, the automotive functional safety standard, to make sure it cannot: from what could go wrong, to how risky each failure is, to the requirements and architecture that keep it safe.
 
+### How a safety case is built
 
-Your job will be to create functional safety documents based on what you learned in the lessons. These documents are simplified versions of what a functional safety manager would create as part of a safety case. A safety case is a collection of documents proving that a project has made a vehicle safer.
+```mermaid
+flowchart LR
+    P["1. Safety plan<br/>roles, process"] --> H["2. Hazard analysis<br/>and risk assessment<br/>→ ASIL per hazard"]
+    H --> F["3. Functional<br/>safety concept<br/>safety goals → requirements"]
+    F --> T["4. Technical<br/>safety concept<br/>allocate to hardware and software"]
+    T --> S["5. Software requirements<br/>and architecture"]
+```
 
+The key hazard: the lane departure warning vibrates the wheel too hard or for too long, so the driver loses control. Each hazard gets an ASIL (A lowest to D highest) from how severe, how likely and how controllable it is, and the higher the ASIL the stricter every later requirement.
 
-### Description of Repo Files
+### Architecture
 
-This repo contains all the files to complete the car nanodegree functional safety project. We are also providing the same files in a google drive folder. Here is the link to the Google Drive folder: [Link to templates](https://drive.google.com/open?id=0ByaZfGJuntGTQWRpNUpuNVVGNlU)
+<table>
+<tr><td width="50%" align="center"><img src="Submission/Architecture_Diagrams/graphic_asset_1.png" width="100%" alt="Item and subsystem boundaries"><br><sub>Item and subsystem boundaries</sub></td><td width="50%" align="center"><img src="Submission/Architecture_Diagrams/graphic_asset_3.png" width="100%" alt="Software architecture with safety blocks and ASILs"><br><sub>Software architecture with safety blocks and ASILs</sub></td></tr>
+</table>
 
+### Documents
 
-The repo contains a PDF file called **Project_Instructions.pdf**. This document gives information about how to approach the project and what is expected. You'll also see a project template folder. There are five files in the folder. You should use these templates to develop your solution:
+| Document | Folder |
+|---|---|
+| Safety plan | [`Submission/01_SafetyPlan_LaneAssistance_Template.docx`](Submission/01_SafetyPlan_LaneAssistance_Template.docx) |
+| Hazard analysis and risk assessment | [`Template_Files/02_HazardAnalysisAndRiskAssessment_Template.xlsx`](Template_Files/02_HazardAnalysisAndRiskAssessment_Template.xlsx) |
+| Functional safety concept | [`Submission/03_FunctionalSafetyConcept_LaneAssistance.docx`](Submission/03_FunctionalSafetyConcept_LaneAssistance.docx) |
+| Technical safety concept | [`Submission/04_TechnicalSafetyConcept_LaneAssistance (1).docx`](Submission/04_TechnicalSafetyConcept_LaneAssistance%20%281%29.docx) |
+| Software requirements and architecture | [`Submission/05_SoftwareRequirementsAndArchitecture_LaneAssistance.docx`](Submission/05_SoftwareRequirementsAndArchitecture_LaneAssistance.docx) |
 
+Built for the Udacity Self-Driving Car Engineer Nanodegree; the templates are Udacity's, the analysis is mine.
 
-* 01_SafetyPlan_LaneAssistance.doc
+---
 
-* 02_HazardAnalysisAndRiskAssessment.xlsx
-
-* 03_FunctionalSafetyConcept_LaneAssistance.doc
-
-* 04_TechnicalSafetyConcept_LaneAssistance.doc
-
-* 05_SoftwareRequirementsAndArchitecture_LaneAssistance.doc
-
-You will need to fill out all five of these documents in order to meet specifications.  
-
-The repo also contains an Architecture_Diagrams folder containing visuals that you will need to complete the reports. These visuals are in no particular order, and you will decide in which document or documents they belong.
-
-
-### Project Rubric
-You can find the project rubric in the classroom. 
-
-
-### Software
-
-To complete the project, you will need a word processor and spreadsheet software.
-
-If you do not have word processing software on your local computer, we suggest using [Google Drive](https://drive.google.com) or [Microsoft Office in the Cloud](https://www.office.com/). Both of these services are free. 
-
-There are also open source word processors such as [LibreOffice](https://www.libreoffice.org/]) and [OpenOffice](https://www.openoffice.org).
-
-
-### Submitting
-For your project submission, please export your work into pdf files. This will ensure that reviewers can review your work no matter what word processing and spreadsheet software you used.
-
-## How to write a README
-A well written README file can enhance your project and portfolio.  Develop your abilities to create professional README files by completing [this free course](https://www.udacity.com/course/writing-readmes--ud777).
-
+<sub>By <a href="https://github.com/sharathsrini">Sharath Srinivasan</a> · more work at <a href="https://sharathsrini.github.io">sharathsrini.github.io</a></sub>
