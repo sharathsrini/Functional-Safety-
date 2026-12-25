@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Functional Safety: Lane Assistance: A full ISO 26262 safety case for a lane keeping feature"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 A lane assistance system nudges the steering wheel when a car drifts out of its lane, and keeps it there. Done wrong, it can steer a car off the road. This project works through ISO 26262, the automotive functional safety standard, to make sure it cannot: from what could go wrong, to how risky each failure is, to the requirements and architecture that keep it safe.
 
 ### How a safety case is built
@@ -31,6 +33,10 @@ The key hazard: the lane departure warning vibrates the wheel too hard or for to
 | Software requirements and architecture | [`Submission/05_SoftwareRequirementsAndArchitecture_LaneAssistance.docx`](Submission/05_SoftwareRequirementsAndArchitecture_LaneAssistance.docx) |
 
 Built for the Udacity Self-Driving Car Engineer Nanodegree; the templates are Udacity's, the analysis is mine.
+
+### Credits
+
+A project of Udacity's Self-Driving Car Engineer Nanodegree. The files in `Template_Files/` and the item under study are Udacity's, under the MIT licence in [`LICENSE`](LICENSE). The filled-in documents in `Submission/` are mine. It is an exercise, not a certified safety case.
 
 ---
 
